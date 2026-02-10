@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BLACKOUT - Cyber Lounge Almaty</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Orbitron', 'sans-serif'],
+            },
+            colors: {
+              primary: '#FFFFFF', // Белый (Акцент)
+              background: '#000000', // Черный
+              surface: '#111111', // Очень темный серый
+              surfaceLight: '#222222', // Темно-серый
+              text: '#E5E5E5', // Светло-серый текст
+              textDim: '#A3A3A3', // Тусклый текст
+            },
+            animation: {
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html { scroll-behavior: smooth; }
+      body { 
+        font-family: 'Inter', sans-serif; 
+        background-color: #000000;
+        color: #E5E5E5;
+      }
+      h1, h2, h3, h4, h5, h6 { font-family: 'Orbitron', sans-serif; }
+      
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333; 
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #fff; 
+      }
+    </style>
+
+<!-- No external stylesheet; Tailwind is loaded via CDN above. -->
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="./script.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
